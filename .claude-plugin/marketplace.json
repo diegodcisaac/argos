@@ -1,0 +1,33 @@
+{
+  "name": "argos",
+  "owner": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "metadata": {
+    "description": "Uma pesquisa em que você vê de onde veio cada afirmação e o que ainda não dá para afirmar.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "argos",
+      "source": "./",
+      "description": "Uma pesquisa em que você vê de onde veio cada afirmação e o que ainda não dá para afirmar.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Diego Isaac"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "pesquisa",
+        "fontes",
+        "mercado",
+        "estrategia",
+        "deep-research",
+        "research",
+        "strategy"
+      ]
+    }
+  ]
+}
