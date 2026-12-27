@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Argos and the line: Research that shows where every claim came from and what still can’t be claimed. On the right, Chocolat the bear at work">
+</picture>
+
 # Argos
 
 **Research that shows where every claim came from, and what still can't be claimed.**
@@ -7,6 +12,8 @@
 > **Language note.** The skill and its reports are in Brazilian Portuguese.
 
 ## What it does
+
+![Chocolat compares two papers with a magnifying glass, next to a card file](assets/chocolat-cena.jpg)
 
 1. **You say what you need to know.** The AI helps turn a topic into a question that can be answered.
 2. **It shows the plan first.** Scope, size and cost, if any. Nothing starts without your yes.
@@ -45,4 +52,4 @@ In the Claude app, compress the `skills/argos` folder and upload it. See the [of
 
 ## Credits and license
 
-The social listening method and the writing rules adapt work by other people, listed in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE), except for the third-party parts listed in the credits.
+The social listening method and the writing rules adapt work by other people, listed in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures. [MIT](LICENSE), except for the third-party parts listed in the credits.

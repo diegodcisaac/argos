@@ -1,4 +1,7 @@
-![argos](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Argos e a frase: Uma pesquisa que mostra de onde veio cada afirmação e o que ainda não dá para afirmar. À direita, a ursa Chocolat em cena">
+</picture>
 
 # Argos
 
@@ -26,6 +29,8 @@ Copie um destes e complete com o seu caso:
 5. **Você recebe o relatório.**
 
 ## O que você recebe
+
+![Chocolat compara dois papéis com uma lupa, ao lado de um arquivo de fichas](assets/chocolat-cena.jpg)
 
 - **A resposta na primeira frase**, com o grau de certeza.
 - **As fontes com link**, e cada fato ligado à sua evidência.
@@ -96,7 +101,9 @@ O modo de ler redes sociais e as regras de escrita adaptam trabalhos de outras p
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 
