@@ -1,55 +1,112 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
-  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Argos and the line: Research that shows where every claim came from and what still can’t be claimed. On the right, Chocolat the bear at work">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Argos and the line: Research with a source for every claim and a degree of certainty for every conclusion. On the right, Chocolat the bear at work">
 </picture>
 
 # Argos
 
-**Research that shows where every claim came from, and what still can't be claimed.**
+**Conduct research in which every claim has an identified source and every conclusion has a stated degree of certainty.**
 
 [Versão em português](README.md)
 
 > **Language note.** The skill and its reports are in Brazilian Portuguese.
 
-## What it does
+Research done by AI can sound confident without showing where the claims came from. Argos, a skill (a package of instructions for AI agents), divides the work into roles: one collects, another verifies, another tries to refute the conclusion, and only then does a writer produce the report.
+
+## The process
+
+1. **Defining the question.** You describe what you need to know, and the AI turns the subject into a research question that can be answered.
+2. **Approving the plan.** The AI presents what it will research, what stays out, the size of the work and the cost, if any. Collection starts only with your approval.
+3. **Collection.** The search covers sources of different kinds and includes the best arguments against the expected answer.
+4. **Verification.** Other roles return to the sources, group copies of the same story and try to refute the conclusions.
+5. **Report.** Only then does the writer produce the document.
+
+## Deliverables
 
 ![Chocolat compares two papers with a magnifying glass, next to a card file](assets/chocolat-cena.jpg)
 
-1. **You say what you need to know.** The AI helps turn a topic into a question that can be answered.
-2. **It shows the plan first.** Scope, size and cost, if any. Nothing starts without your yes.
-3. **It collects from different places**, including the best arguments against the expected answer.
-4. **Other roles check the work.** They reopen sources, group copies of the same story and try to knock the conclusions down.
-5. **You get the report:** the answer with its degree of certainty, sources with links, and a "what we don't know" section.
+- **Answer in the first sentence**, with the degree of certainty.
+- **Sources with links**, and each fact tied to its evidence.
+- **Gaps.** What remained unanswered, where the sources diverge and what would change the conclusion.
+- **Record of the process.** The decisions, the searches with no results and the discarded sources.
 
-See [a sample report](exemplos/fidelidade-supermercados-de-bairro.md) (in Portuguese) from a quick run.
+The [example on loyalty in neighborhood supermarkets](exemplos/fidelidade-supermercados-de-bairro.md) (in Portuguese) is a quick run. It did not find the main number and says so at the very beginning.
 
-| Size | For | Planned agent runs |
+## Research size
+
+| Mode | Purpose | Planned agent runs |
 |---|---|---|
 | Quick | A reliable overview | 8 to 15 |
 | Full | An important decision | 30 to 80 |
-| Update | Revisiting research made here | 10 to 25 |
+| Update | Review of research done with Argos | 10 to 25 |
 
-Agent runs count toward your AI plan's limits. Start with the quick one, and check the main numbers before you use them.
+Each run is a task handed to an agent and counts toward your AI plan's limits. The full mode has high consumption. Start with the quick one and go deeper if necessary.
 
-It works best in Claude Code and Cowork, where each role can be a separate agent. In regular chat the same AI plays every role in turn, so the checking is less independent. Web search must be on.
+## How to use it
+
+Describe your case to the AI or adapt one of these requests:
+
+- "I need to understand the [category] market before a meeting. Do a quick research."
+- "What have people been saying about [subject] in the last six months, and what does the data show?"
+- "I'm leaning toward [decision]. Research it thoroughly, especially what would change my mind."
+- "Update this research: what has changed since it was done?"
+
+If you plan to use company or client data, check first that you are authorized to send it to the AI tool.
+
+## Limits
+
+- **The source may be wrong.** Check the main numbers before you use them.
+- **The decision is yours.** The answer may be "it is not yet possible to know".
+- **Paid or closed pages are not accessed.** The report records what was not read.
+
+## Environments
+
+In **Claude Code** and **Cowork**, each role can be a separate agent, and the verifiers do not see one another's assessments. In **chat**, the same AI performs the roles in sequence. The method works, but the verification is less independent, and the report states this condition. In all three environments, web search must be enabled.
 
 ## Installation
 
-In Claude Code:
+### In the Claude app, without a terminal
+
+1. On this page, click **Code**, then **Download ZIP**. Unzip the file.
+2. Open the `skills` folder and compress the `argos` folder inside it.
+3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the compressed file. If the menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
+4. Start a conversation and describe what you need to know.
+
+If the menu differs, see the [official help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### In Claude Code
 
 ```
 /plugin marketplace add diegodcisaac/argos
 /plugin install argos@argos
 ```
 
-In other agents, with [Node.js](https://nodejs.org) 22.20 or newer:
+### In other agents, with a terminal
 
 ```bash
 npx skills add diegodcisaac/argos -g
 ```
 
-In the Claude app, compress the `skills/argos` folder and upload it. See the [official help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+Requires [Node.js](https://nodejs.org) 22.20 or later. The `-g` option installs the skill for all projects.
 
-## Credits and license
+## Optional tools
 
-The social listening method and the writing rules adapt work by other people, listed in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures. [MIT](LICENSE), except for the third-party parts listed in the credits.
+The AI's native search is sufficient. Argos can also use Monid (a separate paid service for social media data) and [Scrapling](https://github.com/D4Vinci/Scrapling) (free page reading), if you already have them. Any expense depends on your approval.
+
+## Customization
+
+The complete system is in [skills/argos](skills/argos), in text files: 21 roles, the rules, the document templates and the three workflows. The method can also be followed without AI.
+
+## Credits
+
+The social media reading and the writing rules adapt work by other authors. Names and licenses are in [CREDITOS.md](CREDITOS.md) (in Portuguese).
+
+## Author
+
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, a brown bear with a small white flower by her ear">
+
+[Diego Isaac](https://diegoisaac.com.br) is a brand strategist who develops AI skills for strategy, branding and communication. Chocolat, the author's personal AI assistant, collaborated on the project and appears in the images on this page.
+
+## License
+
+[MIT](LICENSE), except for the third-party parts listed in the credits.

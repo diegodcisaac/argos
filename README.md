@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Argos e a frase: Uma pesquisa que mostra de onde veio cada afirmação e o que ainda não dá para afirmar. À direita, a ursa Chocolat em cena">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Argos e a frase: Pesquisa com fonte em cada afirmação e grau de certeza em cada conclusão. À direita, a ursa Chocolat em cena">
 </picture>
 
 # Argos
