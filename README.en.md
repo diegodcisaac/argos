@@ -67,7 +67,7 @@ In **Claude Code** and **Cowork**, each role can be a separate agent, and the ve
 
 ### In the Claude app, without a terminal
 
-1. On this page, click **Code**, then **Download ZIP**. Unzip the file.
+1. On the [main page of the repository](https://github.com/diegodcisaac/argos), click **Code**, then **Download ZIP**. Unzip the file.
 2. Open the `skills` folder and compress the `argos` folder inside it.
 3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the compressed file. If the menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
 4. Start a conversation and describe what you need to know.
