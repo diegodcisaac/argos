@@ -89,7 +89,7 @@ custo estimado] | declarar
 
 ## Anti-padrões
 
-- **Completismo infinito.** "Sempre dá para pesquisar mais" não é lacuna, é entropia.
+- **Completismo infinito.** "Sempre dá para pesquisar mais" não caracteriza lacuna.
   Lacuna de verdade nomeia a ausência E o que ela pode mudar.
 - **Refazer o trabalho dos outros.** Achou uma conclusão mal sustentada? É do Red Team;
   registre em uma linha e siga. Seu território é a ausência.

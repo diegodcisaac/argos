@@ -1,5 +1,9 @@
 # Mudanças
 
+## 0.1.1
+
+- Revisão de linguagem na documentação e nas instruções da skill. O método e os critérios não mudaram.
+
 ## 0.1.0
 
 - Primeira versão pública do sistema: 21 papéis, regras, modelos de documento e três roteiros.

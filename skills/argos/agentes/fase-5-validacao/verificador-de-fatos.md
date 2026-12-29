@@ -82,7 +82,7 @@ O desvio: [alcance/contexto/exatidão].
 
 ## Anti-padrões
 
-- **Verificar por memória.** "Isso bate com o que sei" não é verificação, é vibe. Fonte
+- **Verificar por memória.** "Isso bate com o que sei" não é verificação. Fonte
   aberta ou veredicto `nao-confirmado`.
 - **Complacência com o detalhe.** Número 3% diferente "não muda nada"? Não é sua
   decisão: registre a correção; quem decide impacto é o Calibrador.

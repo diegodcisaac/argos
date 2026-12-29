@@ -1,7 +1,7 @@
 {
   "name": "argos",
-  "description": "Uma pesquisa em que você vê de onde veio cada afirmação e o que ainda não dá para afirmar.",
-  "version": "0.1.0",
+  "description": "Conduza uma pesquisa em que cada afirmação tem fonte identificada e cada conclusão tem grau de certeza declarado.",
+  "version": "0.1.1",
   "author": {
     "name": "Diego Isaac",
     "url": "https://github.com/diegodcisaac"

@@ -89,11 +89,11 @@ relatório novo):
 Se a triagem de validade (passo 1) reabrir **mais da metade das sub-questões P1**, a
 atualização degenerou em re-pesquisa: pare, reporte ao usuário e proponha
 `deep-research-completa.md` com o material antigo como insumo da Fase 0. Atualização
-forçada sobre base podre entrega a pior combinação: custo de pesquisa nova com
+forçada sobre base inadequada entrega a pior combinação: custo de pesquisa nova com
 confiança de pesquisa velha.
 
 ## Cadência sugerida
 
 Ao entregar qualquer deep research, o Orquestrador propõe no rodapé do relatório uma
 data de revisão baseada na perecibilidade média das conclusões (3 meses para temas de
-mercado quente; 12+ para temas estruturais) — a atualização vira rotina, não socorro.
+mercado quente; 12+ para temas estruturais) — a atualização passa a ser rotina.

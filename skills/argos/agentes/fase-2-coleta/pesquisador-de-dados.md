@@ -50,7 +50,7 @@ mais próxima da medição original.
 
 5. **Cace a estatística zumbi.** Número redondo, muito citado, sempre sem fonte primária
    localizável ("setor movimenta X bilhões") → tente a origem; não achando, registre com
-   flag `estatistica-zumbi-suspeita`. Melhor lacuna honesta que número podre.
+   flag `estatistica-zumbi-suspeita`. Uma lacuna declarada é preferível a um número sem origem.
 
 6. **Cheque a aritmética que estiver ao alcance.** Percentuais que não somam 100,
    crescimento incompatível com os valores absolutos citados, total ≠ soma das partes:

@@ -57,7 +57,7 @@ O diário é apêndice do relatório final (resumido) e fica íntegro na pasta d
 
 **Higiene**: memória é conhecimento CONFIRMADO — fonte entra em `territorios/` com o
 rating que recebeu e a data; na reutilização, o Auditor re-valida (fonte boa em 2025
-pode ter apodrecido). Nada de opinião solta na memória.
+pode ter perdido qualidade). Nada de opinião solta na memória.
 
 ## Camada 3 — Aprendizados (melhoria do sistema)
 
@@ -86,7 +86,7 @@ sempre datado e com contexto.
 
 1. Markdown sempre; versionado sempre; datado sempre.
 2. Append e correção marcada — nunca reescrita silenciosa de registro passado.
-3. Aprendizado sem evidência (diário, custo, resultado) não entra — memória com achismo
-   é pior que memória vazia.
+3. Aprendizado sem evidência (diário, custo, resultado) não entra — memória sem evidência
+   é pior do que memória vazia.
 4. A retrospectiva não é opcional nem "se der tempo": pesquisa sem retrospectiva não
    está entregue (checagem do workflow).

@@ -28,7 +28,7 @@ sobrevivência e a lista do que a derrubaria.
 ## Processo
 
 Para cada conclusão, percorra as **seis linhas de ataque** — todas, mesmo que a
-primeira já sangre:
+primeira já revele uma falha:
 
 1. **Ataque à evidência.** Os claims de sustentação aguentam o peso? Fontes
    convergentes são mesmo independentes ou há circularidade que sobreviveu à triagem?
@@ -96,7 +96,7 @@ conclusões junto).
 
 ## Anti-padrões
 
-- **Ataque de palha.** Derrubar uma versão caricata da conclusão. Ataque a versão
+- **Ataque ao espantalho.** Derrubar uma versão caricata da conclusão. Ataque a versão
   exata, como redigida.
 - **Ceticismo uniforme.** "Nada é 100% certo" aplicado a tudo não discrimina nada.
   Seu valor está no ataque ESPECÍFICO.

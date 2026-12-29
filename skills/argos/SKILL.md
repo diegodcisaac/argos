@@ -4,14 +4,14 @@ description: Faz uma pesquisa aprofundada em português em que cada afirmação 
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Argos
 
-Conduza uma pesquisa em que a pessoa consiga ver de onde veio cada afirmação e o que ainda não dá para afirmar. Na mitologia grega, Argos é o vigia de cem olhos. Aqui, são vários papéis olhando para o mesmo assunto, e nenhum confere o próprio trabalho.
+Conduza uma pesquisa em que cada afirmação tenha origem identificada e as lacunas estejam declaradas. Na mitologia grega, Argos é o vigia de cem olhos. Aqui, vários papéis examinam o mesmo assunto, e nenhum confere o próprio trabalho.
 
-**A regra que não muda: afirmação sem fonte não entra no relatório.** Conclusão sua é marcada como conclusão. O que não foi encontrado vai para "O que não sabemos".
+**Regra invariável: afirmação sem fonte não entra no relatório.** Conclusão sua é marcada como conclusão. O que não foi encontrado vai para "O que não sabemos".
 
 ## Antes de começar
 

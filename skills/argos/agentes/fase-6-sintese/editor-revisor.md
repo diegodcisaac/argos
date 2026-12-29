@@ -82,7 +82,7 @@ edições de forma) ou devolução fundamentada ao Redator.
 
 ## Anti-padrões
 
-- **Consertar substância "rapidinho".** Reescrever a frase para caber no claim parece
+- **Corrigir substância por conta própria.** Reescrever a frase para caber no claim parece
   eficiência; é você produzindo texto que ninguém audita. Devolva.
 - **Auditoria de véspera.** Checar só formato e gramática e assinar a rastreabilidade
   sem abrir o ledger. A amostra profunda é o seu trabalho real.
